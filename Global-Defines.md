@@ -48,3 +48,4 @@ As such the chances are divided by 1,1.5 and 2.5 respectively for the game speed
 
 ### Mineral Discovery
 void CvPlot::doImprovement()
+Again, same thing, gamespeed scaling causing very low odds at higher game speeds...

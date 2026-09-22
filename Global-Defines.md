@@ -44,3 +44,7 @@ Game speed for Standard = 100, Epic=150, Marathon=250
 As such the chances are divided by 1,1.5 and 2.5 respectively for the game speeds.
 
 
+
+
+### Mineral Discovery
+void CvPlot::doImprovement()
